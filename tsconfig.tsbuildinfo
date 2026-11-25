@@ -1,0 +1,1 @@
+{"root":["./src/env.d.ts","./src/main.ts","./src/composables/usellm.d.ts","./src/composables/usewebgpu.ts","./src/utils/webgpucompute.ts","./src/app.vue","./src/views/llmchat.vue"],"errors":true,"version":"6.0.3"}
